@@ -1,8 +1,8 @@
 /**
  * Implements a generic stack.  
  * 
- * @author (names)
- * @version (date)
+ * @author John Manuyag
+ * @version 12/2/2026
  */
 public class Stack<E> 
 {
