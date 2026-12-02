@@ -4,7 +4,7 @@
  * @author (names)
  * @version (date)
  */
-public class Stack<E> implements StackInterface<E>
+public class Stack<E> 
 {
     private class Node<E>
     {
@@ -25,5 +25,16 @@ public class Stack<E> implements StackInterface<E>
         head = null;
     }
 
-    //add the required methods here
+    public void push(E element){
+        //Empty Stack
+        if(head == null){
+            head = new Node(element, null);
+        }
+        //At least one element, add to head
+        else{
+            //Must use copy
+            Node<E> oldHead = new Node<E>(head.value, head.next);
+            head = new Node<E>(element, oldHead);
+        }
+    }
 }
