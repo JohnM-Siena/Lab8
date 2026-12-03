@@ -1,11 +1,12 @@
+package Lab8;
+
 /**
  * Implements a generic stack.  
  * 
  * @author John Manuyag
  * @version 12/2/2026
  */
-public class Stack<E> 
-{
+public class Stack<E> implements StackInterface<E> {
     private class Node<E>
     {
         private E value;
