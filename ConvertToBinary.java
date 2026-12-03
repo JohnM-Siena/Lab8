@@ -1,4 +1,4 @@
-package Lab8;
+ 
 import java.util.Scanner;
 
 
@@ -26,31 +26,24 @@ public class ConvertToBinary
             }
             else{
                 //do algo
+                Stack<Integer> binary = new Stack<Integer>();
                 int num = Integer.valueOf(input);
-                StringBuilder binary = new StringBuilder();
-                boolean finished = false;
-                while(!finished){
-                    if(num % 2 == 0){
-                        binary.append("1");
-                    }
-                    else{
-                        binary.append("0");
-                    }
-                    
-                    if(num == 0){
-                        finished = true;    
-                    }
-                    else{
-                        num /= 2;
-                    }
-                    
-                }
+                do{
+                    binary.push(num % 2);
+                    num /= 2;
+                }while(num > 0);
                 
                 //Print result
+                System.out.print("The equivelent binary numer is: ");
+                while(!binary.isEmpty()){
+                    System.out.print(binary.pop());   
+                }
+                System.out.println();
                 
                 //restart loop
                 System.out.println("Press Enter key to continue");
                 user.nextLine();
+                System.out.println();
             }
         }
         while(!done);
