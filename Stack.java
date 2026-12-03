@@ -54,11 +54,13 @@ public class Stack<E>
     }
     
     public E peek() throws NullPointerException{
+        E top;
         if (head == null){
-            throw new NullPointerException("Stack is empty");
+            top = null;
         }
         else{
-            return head.value;
+            top = head.value;
         }
+        return top;
     }
 }
