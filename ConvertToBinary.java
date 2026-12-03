@@ -26,7 +26,27 @@ public class ConvertToBinary
             }
             else{
                 //do algo
+                int num = Integer.valueOf(input);
+                StringBuilder binary = new StringBuilder();
+                boolean finished = false;
+                while(!finished){
+                    if(num % 2 == 0){
+                        binary.append("1");
+                    }
+                    else{
+                        binary.append("0");
+                    }
+                    
+                    if(num == 0){
+                        finished = true;    
+                    }
+                    else{
+                        num /= 2;
+                    }
+                    
+                }
                 
+                //Print result
                 
                 //restart loop
                 System.out.println("Press Enter key to continue");
