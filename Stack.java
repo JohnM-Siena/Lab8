@@ -48,7 +48,7 @@ public class Stack<E>
             
             //Remove from Stack
             head = head.next;
-            
+          
             return top; 
         }
     }
@@ -72,5 +72,9 @@ public class Stack<E>
         }
         
         return isEmpty;
+    }
+    
+    public void clear(){
+        head = null;
     }
 }
