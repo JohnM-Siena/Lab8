@@ -37,4 +37,19 @@ public class Stack<E>
             head = new Node<E>(element, oldHead);
         }
     }
+    
+    public E pop() throws NullPointerException{
+        if(head == null){
+            throw new NullPointerException("Stack is empty");
+        }
+        else{
+            //Get top stack
+            E top = head.value;
+            
+            //Remove from Stack
+            head = head.next;
+            
+            return top; 
+        }
+    }
 }
