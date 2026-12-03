@@ -77,4 +77,30 @@ public class Stack<E>
     public void clear(){
         head = null;
     }
+    
+    public int search(Object obj){
+        int pos = -1;
+        
+        if (head != null){
+            boolean found = false;
+            Node<E> finger = head;
+            pos = 1;
+            
+            while(!found && finger != null){
+                if(finger.value == obj){
+                    found = true;
+                }
+                else{
+                    finger = finger.next;
+                    pos++;
+                }
+            }
+            
+            if(!found){
+                pos = -1;
+            }
+        }
+        
+        return pos;
+    }
 }
