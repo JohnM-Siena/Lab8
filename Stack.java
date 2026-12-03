@@ -87,7 +87,7 @@ public class Stack<E>
             pos = 1;
             
             while(!found && finger != null){
-                if(finger.value == obj){
+                if(finger.value.equals(obj)){
                     found = true;
                 }
                 else{
@@ -102,5 +102,25 @@ public class Stack<E>
         }
         
         return pos;
+    }
+    
+    public String toString(){
+        StringBuilder toReturn = new StringBuilder();
+        
+        if(head != null){
+            Node<E> finger = head;
+            
+            while(finger != null){
+                toReturn.append(finger.value.toString());
+                
+                if(finger.next != null){
+                    toReturn.append(" ");
+                }
+                
+                finger = finger.next;
+            }
+        }
+        
+        return toReturn.toString();
     }
 }
