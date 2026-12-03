@@ -63,4 +63,14 @@ public class Stack<E>
         }
         return top;
     }
+    
+    public boolean isEmpty(){
+        boolean isEmpty = false;
+        
+        if(head == null){
+            isEmpty = true;
+        }
+        
+        return isEmpty;
+    }
 }
