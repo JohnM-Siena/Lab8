@@ -26,11 +26,20 @@ public class PostFixCalculator
             else{
                 //do algo
                 int result = 0;
+                Stack<Character> values = new Stack<Character>();
+                char[] expression = input.toCharArray();
+                for(int i = 0; i < expression.length; i++){
+                    switch (expression[i]){
+                        case ' ': break;
+                        
+                        default: values.push(expression[i]); break;
+                    }
+                        
+                    }
                 
                 //Print result
                 System.out.print("The expression " + input + "results in: " + result);
                 System.out.println();
-                
                 
                 //restart loop
                 System.out.println("Press Enter key to continue");
