@@ -28,4 +28,17 @@ public class Queue<E>
         head = null;
         tail = null;
     }
+    
+    public void enqueue(E element){
+        if(head == null){
+            head = new Node(element, null);
+            tail = head;
+        }
+        else{
+            Node<E> oldNode = tail;
+            tail = new Node(element, null);
+            oldNode.next = tail;
+            tail.previous = oldNode;
+        }
+    }
 }
