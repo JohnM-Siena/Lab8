@@ -41,4 +41,8 @@ public class Queue<E>
             tail.previous = oldNode;
         }
     }
+    
+    public E getFront(){
+        return head.value;
+    }
 }
