@@ -49,4 +49,9 @@ public class Queue<E>
     public boolean isEmpty(){
         return head != null ? true : false;
     }
+    
+    public void clear(){
+        head = null;
+        tail = null;
+    }
 }
