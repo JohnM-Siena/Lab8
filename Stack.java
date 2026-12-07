@@ -1,5 +1,3 @@
-package Lab8;
-
 /**
  * Implements a generic stack.  
  * 
