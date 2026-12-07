@@ -4,7 +4,7 @@
  * @author John Manuyag
  * @version 12/7/2026
  */
-public class Queue<E> 
+public class Queue<E> implements QueueInterface<E>
 {
     private class Node<E>
     {
