@@ -45,4 +45,8 @@ public class Queue<E>
     public E getFront(){
         return head.value;
     }
+    
+    public boolean isEmpty(){
+        return head != null ? true : false;
+    }
 }
