@@ -25,33 +25,33 @@ public class PostFixCalculator
             }
             else{
                 //do algo
-                int result = 0;
+                double result = 0;
                 Stack<String> values = new Stack<String>();
                 String[] expression = input.split(" ");
                 for(int i = 0; i < expression.length; i++){
                     switch (expression[i]){
                         case "+": values.push(String.valueOf(
-                        Integer.valueOf(values.pop()) + 
-                        Integer.valueOf(values.pop()))); break;
+                        Double.valueOf(values.pop()) + 
+                        Double.valueOf(values.pop()))); break;
                         
                         case "-": 
-                        int toSubtract = Integer.valueOf(values.pop());
+                        double toSubtract = Double.valueOf(values.pop());
                         values.push(String.valueOf(
-                        Integer.valueOf(values.pop()) - toSubtract)); break;
+                        Double.valueOf(values.pop()) - toSubtract)); break;
                         
                         case "*": values.push(String.valueOf(
-                        Integer.valueOf(values.pop()) * 
-                        Integer.valueOf(values.pop()))); break;
+                        Double.valueOf(values.pop()) * 
+                        Double.valueOf(values.pop()))); break;
                         
                         case "/": 
-                        int divisor = Integer.valueOf(values.pop());
+                        double divisor = Double.valueOf(values.pop());
                         values.push(String.valueOf(
-                        Integer.valueOf(values.pop()) / divisor)); break;
+                        Double.valueOf(values.pop()) / divisor)); break;
                         
                         default: values.push(expression[i]); break;
                     }   
                 }
-                result = Integer.valueOf(values.pop());
+                result = Double.valueOf(values.pop());
                 
                 //Print result
                 System.out.print("The expression " + input + " results in: " + result);
