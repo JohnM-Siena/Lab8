@@ -62,4 +62,21 @@ public class Queue<E>
         
         return toReturn;
     }
+    
+    @Override
+    public String toString(){
+        StringBuilder toReturn = new StringBuilder();    
+        
+        Node<E> finger = head;
+        
+        while(finger != null){
+            toReturn.append(finger.value.toString());
+            if(finger.next != null){
+                toReturn.append(" ");
+            }
+            finger = finger.next;
+        }
+        
+        return toReturn.toString();
+    }
 }
