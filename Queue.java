@@ -54,4 +54,12 @@ public class Queue<E>
         head = null;
         tail = null;
     }
+    
+    public E dequeue(){
+        E toReturn = head.value;
+        
+        head = head.next;
+        
+        return toReturn;
+    }
 }
